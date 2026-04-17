@@ -1,0 +1,27 @@
+LOGO CREATION INSTRUCTIONS (BYTE ARRAY VERSION)
+==============================================
+
+Logo'yu byte array olarak yüklemek için:
+
+1. PNG dosyası oluşturun:
+   - Boyut: 70x70 piksel
+   - Arka plan: Şeffaf
+   - İçerik: Beyaz "A" harfi, kalın, ortalanmış
+   - Font: Temiz, sans-serif (Arial veya Helvetica)
+
+2. PNG'yi byte array'e çevirin:
+
+   YÖNTEM 1 - Python script kullanın:
+   ```bash
+   python convert_to_bytes.py logo.png
+   ```
+
+   YÖNTEM 2 - Online converter:
+   - https://www.browserling.com/tools/image-to-bytes
+   - PNG dosyanızı yükleyin ve byte'ları alın
+
+3. Elde ettiğiniz byte array'i logo_loader.cpp dosyasındaki logoBytes array'ine yapıştırın
+
+4. Projeyi derleyin ve çalıştırın
+
+NOT: PNG dosyası küçük olmalı (70x70 piksel) ki byte array çok büyük olmasın.

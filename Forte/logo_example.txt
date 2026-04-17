@@ -1,0 +1,31 @@
+LOGO DESIGN EXAMPLE
+==================
+
+Here's a simple ASCII representation of what your logo should look like:
+
+    ████████
+   ██      ██
+  ██        ██
+ ██          ██
+██            ██
+████████████████
+██            ██
+██            ██
+██            ██
+██            ██
+
+This represents a clean, bold "A" letter that should be:
+- 70x70 pixels
+- White color (#FFFFFF) on transparent background
+- Centered both horizontally and vertically
+- Clean, sans-serif font style
+
+To create the actual logo.png file:
+
+1. Open any image editor (Photoshop, GIMP, Paint.NET, etc.)
+2. Create a new image: 70x70 pixels, transparent background
+3. Add text: "A" in white color, bold font, centered
+4. Save as PNG with transparency
+5. Place the file in the Forte directory as "logo.png"
+
+The application will automatically load and display this logo in the interface.
